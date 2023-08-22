@@ -21,6 +21,7 @@
 - **c)**  Hexadecimal Value for the Two-Byte Frame type field : **Type: IPv4 (0x0800)**
   - This corresponds to the **IP protocol** .
   - The frame type filed indicates that the next layer above IP – the layer to which the payload of the Ethernet frame will be passed – is **IP**.
+- ![image](https://github.com/NANDITHA90/IP-LAB5A/assets/85455463/a992777f-6ae2-4bda-91ce-84a816049917)
 
 ### **3)** ARP **Request** Packets
 
